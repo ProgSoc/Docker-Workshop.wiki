@@ -12,7 +12,7 @@ Bind Mounts let you mount a file or folder from your host machine into a contain
 
 Volumes are fully created and managed by Docker and are stored in a directory on the Docker. Volumes can be used for multiple containers, and persist even if their containers are stopped.
 
-**This should be your primary persistence method on Windows/Mac as they have significantly better I/O compared to other mounts.**
+**This should be your primary persistence method on Windows/Mac as they have significantly better I/O on volume mounts compared to other mounts.**
 
 ## tmpfs Mounts (Linux Only)
 
